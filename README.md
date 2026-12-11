@@ -6,6 +6,7 @@ Projeto de ciência de dados com dados abertos do TSE (eleições gerais de 2006
 
 ## Pergunta e escopo
 
+- **Decisão e quem decide:** Com base nas eleições de 2006 a 2018, qual tipo de verba de campanha mais pesa na eleição de um candidato a deputado federal e como fica a bancada de cada partido na Câmara em 2022, para que dirigentes de partido decidam como distribuir a verba de campanha?
 - **Pergunta central:** como vai ser a disposição dos partidos na Câmara dos Deputados nos próximos anos com base nas eleições anteriores?
 - **Pergunta do modelo:** qual tipo de verba de campanha pesa mais na eleição de um candidato a deputado federal? O modelo aprende com as eleições de 2006 a 2018 e prevê os resultados de 2022.
 - **Hipóteses exploradas na EDA:** H1 (o peso da verba muda com o espectro político do partido) e H2 (o tamanho do estado influencia essa relação).
