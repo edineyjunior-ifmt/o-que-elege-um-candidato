@@ -71,7 +71,7 @@ projeto_eleicoes_tse/
 ## Resultados principais
 
 - **O tipo de verba que mais pesa depende do regime de financiamento.** Doações de empresas pesaram mais enquanto existiam (2006 a 2014) e valem zero em 2018 e 2022. A verba do partido ganha peso a cada eleição (0,011 em 2006, 0,135 em 2018); a de pessoa física é estável (0,045 a 0,071). Verba própria, de outros candidatos e outras pesam pouco.
-- **Desempenho em 2022:** precisão média de 0,564 contra 0,052 do baseline, cerca de 11 vezes mais. Com divisão aleatória o resultado era 0,685, otimista para o objetivo de prever o futuro.
+- **Desempenho em 2022:** precisão média de 0,564 contra 0,052 do baseline, cerca de 11 vezes mais.
 - **Bancada prevista:** 82% das cadeiras ficaram no partido certo (92 de 513 no partido errado), mas o modelo subestimou o PL (48 previstas contra 98) e o PT (51 contra 69).
 
 ## Limitações
