@@ -58,7 +58,8 @@ projeto_eleicoes_tse/
 ├── dataset/
 │   ├── candidaturas_analise.parquet   # base de análise (uma linha por candidatura)
 │   ├── base_analitica.csv             # mesma base de análise, em CSV
-│   └── previsoes.csv                  # previsões do modelo para 2022
+│   ├── previsoes.csv                  # previsões do modelo para 2022, com posição no estado e previsto eleito
+│   └── importancia_verbas.csv         # peso de cada tipo de verba, por ano (alimenta a tela)
 └── logs/
 ```
 
