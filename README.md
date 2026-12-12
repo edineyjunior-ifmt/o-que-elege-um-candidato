@@ -2,7 +2,7 @@
 
 Projeto de ciência de dados com dados abertos do TSE (eleições gerais de 2006 a 2022), do 4º semestre de Tecnologia em Inteligência Artificial e Ciência de Dados (IFMT, Campus Várzea Grande, turma 2026.2).
 
-**Equipe:** Ediney, Adriano Priebe Ciqueira, João Flávio Pompeo Silva Matos e Victor Maeda Chinen.
+**Equipe:** Ediney José da Silva Magalhães Júnior, Adriano Priebe Ciqueira, João Flávio Pompeo Silva Matos e Victor Maeda Chinen.
 
 ## Pergunta e escopo
 
@@ -16,7 +16,7 @@ Projeto de ciência de dados com dados abertos do TSE (eleições gerais de 2006
 
 | Fonte | O que é | Como entra no projeto |
 | :--- | :--- | :--- |
-| Portal de Dados Abertos do TSE (`cdn.tse.jus.br`) | Candidatos, resultado da votação, prestação de contas (receitas e despesas) e bens declarados, 2006 a 2022 | Baixado automaticamente pelo notebook |
+| [Portal de Dados Abertos do TSE](https://dadosabertos.tse.jus.br/) (cdn.tse.jus.br) | Candidatos, resultado da votação, prestação de contas (receitas e despesas) e bens declarados, 2006 a 2022 | Baixado automaticamente pelo notebook (download feito em 12/10/2026) |
 | Brazilian Legislative Survey (BLS), Zucco e Power (2023) | Posição ideológica estimada dos partidos (arquivo `bls9_estimates_partiespresidents_long.csv`) | Baixado manualmente (passo 3 abaixo) |
 
 Dados da BLS: Harvard Dataverse, DOI `10.7910/DVN/6KVTUV`.
@@ -24,6 +24,7 @@ Dados da BLS: Harvard Dataverse, DOI `10.7910/DVN/6KVTUV`.
 ## Como rodar do zero
 
 Pré-requisitos: uma conta Google (o notebook roda no Google Colab e grava os arquivos no Google Drive de quem executa).
+**Espaço necessário:** cerca de 4,3 GB no Google Drive (arquivos baixados do TSE, arquivos em Parquet e a base final).
 
 1. Abra o notebook `PPI_4semestre_pipeline_projeto_eleicoes_tse.ipynb` no [Google Colab](https://colab.research.google.com) (Arquivo → Fazer upload do notebook, ou Abrir do GitHub).
 2. Execute a **primeira célula**. Ela conecta o Drive (autorize o acesso) e cria a pasta `MyDrive/projeto_eleicoes_tse` com as subpastas do projeto.
