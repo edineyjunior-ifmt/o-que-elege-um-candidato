@@ -81,7 +81,7 @@ projeto_eleicoes_tse/
 
 ## Tela em Power BI
 
-O arquivo `tela_o_que_elege_um_candidato.pbix`, na raiz do repositório, abre no Power BI Desktop e usa os arquivos `previsoes.csv` e `importancia_verbas.csv` gerados pelo notebook. A tela tem um filtro por estado, quatro indicadores (candidaturas, acerto no topo do ranking, precisão média e cadeiras no partido certo), o ranking das 15 candidaturas com maior chance de eleição, a bancada prevista e real dos 12 maiores partidos e o peso de cada tipo de verba por eleição.
+O arquivo `KPIs Modelo TSE.pbix`, na raiz do repositório, abre no Power BI Desktop e usa os arquivos `previsoes.csv` e `importancia_verbas.csv` gerados pelo notebook. A tela tem um filtro por estado, quatro indicadores (candidaturas, acerto no topo do ranking, precisão média e cadeiras no partido certo), o ranking das 15 candidaturas com maior chance de eleição, a bancada prevista e real dos 12 maiores partidos e o peso de cada tipo de verba por eleição.
 
 ## Limitações
 
