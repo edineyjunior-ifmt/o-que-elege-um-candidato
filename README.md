@@ -79,6 +79,10 @@ projeto_eleicoes_tse/
 - **Desempenho em 2022:** precisão média de 0,564 contra 0,052 do baseline, cerca de 11 vezes mais.
 - **Bancada prevista:** 82% das cadeiras ficaram no partido certo (92 de 513 no partido errado), mas o modelo subestimou o PL (48 previstas contra 98) e o PT (51 contra 69).
 
+## Tela em Power BI
+
+O arquivo `tela_o_que_elege_um_candidato.pbix`, na raiz do repositório, abre no Power BI Desktop e usa os arquivos `previsoes.csv` e `importancia_verbas.csv` gerados pelo notebook. A tela tem um filtro por estado, quatro indicadores (candidaturas, acerto no topo do ranking, precisão média e cadeiras no partido certo), o ranking das 15 candidaturas com maior chance de eleição, a bancada prevista e real dos 12 maiores partidos e o peso de cada tipo de verba por eleição.
+
 ## Limitações
 
 - Mudança de regime do financiamento (fim das doações de empresas e fundo partidário) entre treino e teste.
